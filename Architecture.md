@@ -13,7 +13,7 @@ We'll discuss them one by one.
 
 - This is the **main application** that we're primarily building. This automatically consists of `vparse`, `vdownload` and `vconsolid`.
 - A schematic is shown below which shows the architecture of the actual application -
-![image](https://github.com/GhostVaibhav/vupdate/assets/48472541/a731a4d6-6577-436b-a801-c9568c89aa5d)
+![image](https://github.com/GhostVaibhav/vupdate/assets/48472541/8485e6a9-6f41-43bb-9854-2052a49a3038)
 - `vlib` will be explained further on the page.
 - `vupdate` generates an executable, which is a standalone updater that can be used with any application. The invocation involves specifying a `config.json` which contains a key `server` specifying the file server to download from.
 - In summary, `vupdate` is like the main logic application.
