@@ -1,11 +1,12 @@
 ## Main things
 
-The architecture consists of 5 main things -
+The architecture consists of 6 main things -
 1. `vupdate`
 2. `vparse`
 3. `vdownload`
 4. `vconsolid`
 5. `vpack`
+6. `vlib`
 
 We'll discuss them one by one.
 
@@ -13,8 +14,7 @@ We'll discuss them one by one.
 
 - This is the **main application** that we're primarily building. This automatically consists of `vparse`, `vdownload` and `vconsolid`.
 - A schematic is shown below which shows the architecture of the actual application -
-![image](https://github.com/GhostVaibhav/vupdate/assets/48472541/8485e6a9-6f41-43bb-9854-2052a49a3038)
-- `vlib` will be explained further on the page.
+![Architecture](https://github.com/GhostVaibhav/vupdate/assets/48472541/d3f36321-b9e8-49c0-9c36-8ecb66db5c5d)
 - `vupdate` generates an executable, which is a standalone updater that can be used with any application. The invocation involves specifying a `config.json` which contains a key `server` specifying the file server to download from.
 - In summary, `vupdate` is like the main logic application.
 
@@ -40,10 +40,10 @@ We'll discuss them one by one.
 - This is a **standalone application** that is created for indexing the files on the server in a format known to the `vupdate` application.
 - This application spits out a `filelist.json` file that is initially downloaded from the server for verification purposes.
 
-## But, what is `vlib` then?
+### 6. `vlib`
 
 - `vlib` is a library to the `vupdate` application. It is available as a static library for other applications to link to, extending the functionality and easing integration with other applications.
-- It has completed its review phase and stands completed on **20 Nov 2023**.
+- It doesn't require a `config.json` for functioning, although support would be added in the future release to switch between these modes.
 
 ## What if I have more doubts regarding the project?
 
