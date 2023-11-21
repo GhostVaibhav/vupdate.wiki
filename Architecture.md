@@ -42,8 +42,8 @@ We'll discuss them one by one.
 
 ## But, what is `vlib` then?
 
-- `vlib` is also a work-in-progress library to the `vupdate` application. It would be available as a static or dynamic library for other applications to link to, extending the functionality and easing integration with other applications.
-- It is still under review phase and is subject to completion till **20 Nov 2023**.
+- `vlib` is a library to the `vupdate` application. It is available as a static library for other applications to link to, extending the functionality and easing integration with other applications.
+- It has completed its review phase and stands completed on **20 Nov 2023**.
 
 ## What if I have more doubts regarding the project?
 
